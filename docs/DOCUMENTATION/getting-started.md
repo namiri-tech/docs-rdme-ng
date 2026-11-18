@@ -131,7 +131,7 @@ Explore the API endpoints [here](/reference)
 
 Once again, thank you for reviewing the getting started page of the DigiTax Nigeria API hub. We're excited you're here! 💚
 
-We invite you to use **DigiTax Nigeria API** to integrate your system with NRS E-Invoicing System for automation and to reduce platform-hopping
+We invite you to use the **DigiTax Nigeria API** to integrate your system with the NRS E-Invoicing System for automation and to reduce platform-hopping
 
 To recap:
 
