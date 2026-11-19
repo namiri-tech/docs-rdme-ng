@@ -3,7 +3,7 @@ info:
   title: DigiTax Nigeria API Endpoints
   description: DigiTax Nigeria Public API
   version: '3'
-  termsOfService: https://digitax.tech/page/terms
+  termsOfService: https://digitax.tech/terms
   contact:
     name: DigiTax
     url: https://digitax.tech
@@ -630,14 +630,14 @@ paths:
                 invoice_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the invoice was created in the format
                     YYYY-MM-DD
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this invoice was issued in the format
                     YYYY-MM-DD
@@ -655,7 +655,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -741,7 +741,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the invoice is due for payment in the
                     format YYYY-MM-DD
@@ -917,14 +917,14 @@ paths:
                 return_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this credit note was created in the format
                     YYYY-MM-DD
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this credit note was issued in the format
                     YYYY-MM-DD
@@ -938,7 +938,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -1024,7 +1024,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the credit note is due for payment in the
                     format YYYY-MM-DD
@@ -1194,14 +1194,14 @@ paths:
                 debit_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this debit note was created in the format
                     YYYY-MM-DD
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this debit note was issued in the format
                     YYYY-MM-DD
@@ -1215,7 +1215,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -1300,7 +1300,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the debit note is due for payment in the
                     format YYYY-MM-DD
@@ -1708,7 +1708,7 @@ paths:
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this invoice was issued in the format
                     YYYY-MM-DD
@@ -1726,7 +1726,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -1812,7 +1812,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the invoice is due for payment in the
                     format YYYY-MM-DD
@@ -2017,14 +2017,14 @@ paths:
                 return_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this credit note was created in the format
                     YYYY-MM-DD
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this credit note was issued in the format
                     YYYY-MM-DD
@@ -2038,7 +2038,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -2124,7 +2124,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the credit note is due for payment in the
                     format YYYY-MM-DD
@@ -2292,14 +2292,14 @@ paths:
                 return_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this credit note was created in the format
                     YYYY-MM-DD
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this credit note was issued in the format
                     YYYY-MM-DD
@@ -2313,7 +2313,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -2347,7 +2347,7 @@ paths:
                     issue_date:
                       type: string
                       format: date
-                      example: '2023-01-17'
+                      example: '2026-11-18'
                       description: >-
                         The date on which the original invoice was issued in the
                         format YYYY-MM-DD
@@ -2520,7 +2520,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the credit note is due for payment in the
                     format YYYY-MM-DD
@@ -2761,14 +2761,14 @@ paths:
                 debit_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this debit note was created in the format
                     YYYY-MM-DD
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this debit note was issued in the format
                     YYYY-MM-DD
@@ -2782,7 +2782,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -2867,7 +2867,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the debit note is due for payment in the
                     format YYYY-MM-DD
@@ -3164,7 +3164,7 @@ paths:
                 issue_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which this invoice was issued in the format
                     YYYY-MM-DD
@@ -3176,7 +3176,7 @@ paths:
                 due_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The date on which the invoice is due for payment in the
                     format YYYY-MM-DD
@@ -3187,7 +3187,7 @@ paths:
                 tax_point_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: >-
                     The actual date when the tax becomes applicable in the
                     format YYYY-MM-DD
@@ -3226,7 +3226,7 @@ paths:
                 actual_delivery_date:
                   type: string
                   format: date
-                  example: '2026-07-14'
+                  example: '2026-11-18'
                   description: The date the goods or services were delivered
                 payment_terms_note:
                   type: string
@@ -4056,12 +4056,12 @@ components:
         invoice_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date on which the invoice was created in the format YYYY-MM-DD
         issue_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date on which this invoice was issued in the format YYYY-MM-DD
         issue_time:
           type: string
@@ -4097,7 +4097,7 @@ components:
         tax_point_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: >-
             The actual date when the tax becomes applicable in the format
             YYYY-MM-DD
@@ -4143,7 +4143,7 @@ components:
         delivery_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date on which the goods or services were delivered
         status:
           type: string
@@ -4260,7 +4260,7 @@ components:
         due_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: >-
             The date on which the invoice is due for payment in the format
             YYYY-MM-DD
@@ -4413,7 +4413,7 @@ components:
         issue_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date on which the document was issued in the format YYYY-MM-DD
     TaxBreakdown:
       type: object
@@ -4491,7 +4491,7 @@ components:
         issue_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: >-
             The date on which the invoice was issued by the supplier in the
             format YYYY-MM-DD
@@ -4507,7 +4507,7 @@ components:
         tax_point_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: >-
             The actual date when the tax becomes applicable in the format
             YYYY-MM-DD
@@ -4530,7 +4530,7 @@ components:
         delivery_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date on which the goods or services were delivered
         line_extension_amount:
           type: number
@@ -4623,7 +4623,7 @@ components:
         due_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: >-
             The date on which the invoice is due for payment in the format
             YYYY-MM-DD
@@ -4850,7 +4850,7 @@ components:
         issue_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date on which this invoice was issued in the format YYYY-MM-DD
         issue_time:
           type: string
@@ -4860,7 +4860,7 @@ components:
         due_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: >-
             The date on which the invoice is due for payment in the format
             YYYY-MM-DD
@@ -4871,7 +4871,7 @@ components:
         tax_point_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: >-
             The actual date when the tax becomes applicable in the format
             YYYY-MM-DD
@@ -4910,7 +4910,7 @@ components:
         actual_delivery_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date the goods or services were delivered
         payment_terms_note:
           type: string
@@ -5132,12 +5132,12 @@ components:
         start_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The start date of the delivery period in YYYY-MM-DD format
         end_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The end date of the delivery period in YYYY-MM-DD format
     AllowanceCharge:
       type: object
@@ -5374,7 +5374,7 @@ components:
         payment_due_date:
           type: string
           format: date
-          example: '2026-07-14'
+          example: '2026-11-18'
           description: The date when the payment is due in YYYY-MM-DD format
     InvoiceAddress:
       type: object
