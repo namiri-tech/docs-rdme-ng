@@ -10,7 +10,7 @@ We introduced DigiTax Nigeria and NRS e-Invoicing on the [getting-started page](
 
 ## NRS
 
-The National Revenue Service (NRS) is Nigeria's tax authority. NRS has had a [long history with significant milestones from 1903](https://firs.gov.ng/firs-organization/history-and-milestones).
+The National Revenue Service (NRS) is Nigeria's tax authority. NRS, formerly the Federal Inland Revenue Service (FIRS), has a long history with significant milestones dating back to 1903. See the [NRS website](https://nrs.gov.ng/) for more.
 
 In 2007, NRS got financial and administrative autonomy with the passage of the Federal Inland Revenue Service (establishment) Act 2007.
 
