@@ -10,7 +10,7 @@ These are the steps needed to get enabled for NRS E-Invoicing and go LIVE on Dig
 
 ## Enable Your Business Entity for e-invoicing
 
-1. Access the NRS e-invoicing portal on [einvoice.firs.gov.ng/login](https://einvoice.firs.gov.ng/login)
+1. Access the NRS e-invoicing portal on [einvoice.nrs.gov.ng/login](https://einvoice.nrs.gov.ng/login)
 2. Navigate to the **Businesses** Tab to check your e-invoicing enablement status.
 3. If not enabled, select “Get Enabled” to initiate setup.
 
@@ -22,7 +22,7 @@ These are the steps needed to get enabled for NRS E-Invoicing and go LIVE on Dig
    * Input your ERP details, and set a decryption code
    * Submit the form to trigger NRS review and approval for e-invoicing access.
 
-You can also submit your data on the enablement form on [einvoice.firs.gov.ng/enablement](https://einvoice.firs.gov.ng/enablement) without logging into <Glossary>NRS</Glossary> e-invoicing portal.
+You can also submit your data on the enablement form on [einvoice.nrs.gov.ng/enablement](https://einvoice.nrs.gov.ng/enablement) without logging into <Glossary>NRS</Glossary> e-invoicing portal.
 
 ## Set up a cloud account, and business on DigiTax dashboard
 
